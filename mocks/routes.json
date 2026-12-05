@@ -1,0 +1,27 @@
+{
+  "/api/qa": {
+    "status": 200,
+    "delay": 0.3,
+    "body": {
+      "answer": "mock answer",
+      "references": [{"doc_id": "DOC-001", "score": 0.92}]
+    }
+  },
+  "/api/login": {
+    "status": 200,
+    "body": {"token": "mock-token", "user_id": 1}
+  },
+  "/api/documents": {
+    "status": 200,
+    "body": {"items": []}
+  },
+  "/api/error": {
+    "status": 500,
+    "body": {"error": "internal error"}
+  },
+  "/api/slow": {
+    "status": 200,
+    "delay": 5,
+    "body": {"msg": "slow response"}
+  }
+}
